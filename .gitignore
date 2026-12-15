@@ -1,0 +1,11 @@
+# Compiled Java classes
+bin/
+out/
+*.class
+
+# Eclipse workspace metadata (if accidentally created in project root)
+.metadata/
+
+# OS files
+.DS_Store
+Thumbs.db
